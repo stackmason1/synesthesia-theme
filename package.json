@@ -1,0 +1,68 @@
+{
+    "name": "synesthesia-theme",
+    "version": "1.0.0",
+    "displayName": "Synesthesia Synthwave",
+    "description": "A synesthetic coding experience — where code becomes music and colors become sound. Retro-neon theme inspired by 80s synthwave.",
+    "publisher": "SynesthesiaStudio",
+    "author": {
+        "name": "Synesthesia Studio",
+        "url": "https://github.com/synesthesia-studio"
+    },
+    "license": "MIT",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": ["Themes"],
+    "keywords": [
+        "synesthesia",
+        "synthwave",
+        "retro",
+        "neon",
+        "80s",
+        "dark",
+        "theme",
+        "color-theme",
+        "syntax",
+        "highlighting",
+        "developer",
+        "programming",
+        "music"
+    ],
+    "icon": "src/icon.png",
+    "galleryBanner": {
+        "color": "#0F0E17",
+        "theme": "dark"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/synesthesia-studio/synesthesia-theme"
+    },
+    "bugs": {
+        "url": "https://github.com/synesthesia-studio/synesthesia-theme/issues"
+    },
+    "homepage": "https://github.com/synesthesia-studio/synesthesia-theme#readme",
+    "contributes": {
+        "themes": [
+            {
+                "label": "Synesthesia Synthwave",
+                "uiTheme": "vs-dark",
+                "path": "./themes/synesthesia.json"
+            },
+            {
+                "label": "Synesthesia Synthwave Dawn",
+                "uiTheme": "vs-dark",
+                "path": "./themes/synesthesia-dawn.json"
+            },
+            {
+                "label": "Synesthesia Synthwave Dusk",
+                "uiTheme": "vs-dark",
+                "path": "./themes/synesthesia-dusk.json"
+            },
+            {
+                "label": "Synesthesia Synthwave Midnight",
+                "uiTheme": "vs-dark",
+                "path": "./themes/synesthesia-midnight.json"
+            }
+        ]
+    }
+}
