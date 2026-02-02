@@ -209,10 +209,10 @@ _Check them all by switching in the command palette!_
 
 ```sh
 # Marketplace Way
-code --install-extension stackmason1.synesthesia-theme
+code --install-extension synesthesia-studio.synesthesia-theme
 
 # Or manual (super geeky)
-git clone https://github.com/stackmason1/synesthesia-theme.git
+git clone https://github.com/stackmason1/synesthesia-theme/synesthesia-theme.git
 cp -R synesthesia-theme ~/.vscode/extensions/
 ```
 
@@ -271,12 +271,11 @@ All major languages + most niche ones (from Ada to Zig).
 
 ## 🥁 Credits
 
-Created by **stackmason1
-Dylan Evans**  
+Created by **stackmason1**  
 💗 Inspired by real synesthetes & 80s music videos  
 ["Code you can hear, music you can see"]
 
-[GitHub @stackmason1](https://github.com/stackmason1/synesthesia-theme) &mdash; MIT License 2025
+[GitHub @synesthesia-studio](https://github.com/stackmason1/synesthesia-theme) &mdash; MIT License 2025
 
 ---
 
@@ -286,5 +285,4 @@ Dylan Evans**
 
 ---
 
-**Made with <span style="color:#FF6AC1;">💜 & soundwaves</span> by Synesthesia Studio**
-
+**Made with <span style="color:#FF6AC1;">💜 & soundwaves</span> by stackmason1**
