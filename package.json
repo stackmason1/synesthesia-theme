@@ -3,9 +3,9 @@
     "version": "1.0.0",
     "displayName": "Synesthesia Synthwave",
     "description": "A synesthetic coding experience — where code becomes music and colors become sound. Retro-neon theme inspired by 80s synthwave.",
-    "publisher": "SynesthesiaStudio",
+    "publisher": "stackmason1",
     "author": {
-        "name": "stackmason1",
+        "name": "Dylan Evans",
         "url": "https://github.com/stackmason1/synesthesia-theme"
     },
     "license": "MIT",
@@ -35,7 +35,7 @@
     },
     "repository": {
         "type": "git",
-        "url": "https://github.com/stackmason1/synesthesia-theme"
+        "url": "https://github.com/stackmason1/synesthesia-theme/"
     },
     "bugs": {
         "url": "https://github.com/stackmason1/synesthesia-theme/issues"
@@ -66,4 +66,3 @@
         ]
     }
 }
-
